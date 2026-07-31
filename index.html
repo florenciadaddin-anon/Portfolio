@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arantza Fernandez Barrenechea — Portfolio Audiovisual</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cortina de apertura, estilo sala de cine -->
+<div class="cortina" id="cortina" aria-hidden="true">
+  <div class="cortina-panel cortina-panel--izq"></div>
+  <div class="cortina-panel cortina-panel--der"></div>
+  <span class="cortina-marca">A · B </span>
+</div>
+
+<!-- NAV -->
+<header class="site-header">
+  <a href="#top" class="logo">Arantza <em>Barrenechea</em></a>
+  <nav class="nav" id="nav">
+    <a href="#reel">Reel</a>
+    <a href="#proyectos">proyectos</a>
+    <a href="#sobre-mi">Perfil</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <p class="kicker">Dirección · Montaje · MMXXVI</p>
+  <h1 class="hero-title">
+    <span>El cine</span>
+    <span class="hero-title__cursiva">como lenguaje</span>
+    <span>del tiempo</span>
+  </h1>
+  <p class="hero-sub">Estudiante de Cine</p>
+  <a href="#reel" class="enlace-dorado">
+    Ver el reel <span>→</span>
+  </a>
+</section>
+
+<!-- REEL -->
+<section class="reel" id="reel">
+  <div class="titulo-seccion">
+    <span class="numero-romano">I.</span>
+    <h2>Reel de <em>demostración</em></h2>
+  </div>
+
+  <div class="marco">
+    <div class="marco-interior">
+      <!-- Reemplazar por <iframe> de YouTube/Vimeo o <video> -->
+      <div class="marco-placeholder">Colocar aquí el reel — 16:9 (YouTube / Vimeo / .mp4)</div>
+    </div>
+    <div class="marco-pie">
+      <span>Duración 01:32</span>
+      <span>24 fps</span>
+    </div>
+  </div>
+</section>
+
+<!-- OBRA -->
+<section class="obra" id="proyectos">
+  <div class="titulo-seccion">
+    <span class="numero-romano">II.</span>
+    <h2>Selección de <em>obra</em></h2>
+  </div>
+
+  <div class="filtros" id="filtros">
+    <button class="filtro es-activo" data-filtro="todos">Todo</button>
+    <button class="filtro" data-filtro="corto">Cortometraje</button>
+    <button class="filtro" data-filtro="doc">Documental</button>
+    <button class="filtro" data-filtro="musical">Video musical</button>
+  </div>
+
+  <div class="galeria" id="galeria">
+
+    <article class="obra-item" data-categoria="corto">
+      <span class="obra-num">I</span>
+      <div class="obra-media">
+        <img src="img/umbral.svg" alt="Fotograma del cortometraje Umbral">
+        <span class="obra-play">▶</span>
+      </div>
+      <h3>Umbral</h3>
+      <p>Cortometraje de ficción — 12 min — 2025</p>
+    </article>
+
+    <article class="obra-item" data-categoria="doc">
+      <span class="obra-num">II</span>
+      <div class="obra-media">
+        <img src="img/oficio.svg" alt="Fotograma del documental Oficio">
+        <span class="obra-play">▶</span>
+      </div>
+      <h3>Oficio</h3>
+      <p>Documental corto — 18 min — 2024</p>
+    </article>
+
+    <article class="obra-item" data-categoria="musical">
+      <span class="obra-num">III</span>
+      <div class="obra-media">
+        <img src="img/marea.svg" alt="Fotograma del video musical Marea">
+        <span class="obra-play">▶</span>
+      </div>
+      <h3>Marea</h3>
+      <p>Video musical — 3:20 min — 2024</p>
+    </article>
+
+    <article class="obra-item" data-categoria="corto">
+      <span class="obra-num">IV</span>
+      <div class="obra-media">
+        <img src="img/interludio.svg" alt="Fotograma del cortometraje Interludio">
+        <span class="obra-play">▶</span>
+      </div>
+      <h3>Interludio</h3>
+      <p>Cortometraje experimental — 7 min — 2023</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- PERFIL -->
+<section class="perfil" id="sobre-mi">
+  <div class="perfil-texto">
+    <div class="titulo-seccion">
+      <span class="numero-romano">III.</span>
+      <h2>Detrás de <em>cámara</em></h2>
+    </div>
+    <p>Estudiante de Cine </p>
+    <ul class="lista-oficios">
+      <li>Dirección</li>
+      <li>Montaje — Premiere / DaVinci Resolve</li>
+      <li>Guion</li>
+      <li>Dirección de fotografía</li>
+      <li>Sonido directo</li>
+    </ul>
+  </div>
+  <aside class="perfil-ficha">
+    <div class="ficha-fila"><span>Nombre</span><span>Arantza Barrenechea</span></div>
+    <div class="ficha-fila"><span>Formación</span><span>Lic. en Cine</span></div>
+    <div class="ficha-fila"><span>Sede</span><span>Ciudad, País</span></div>
+    <div class="ficha-fila"><span>Disponibilidad</span><span>Freelance</span></div>
+  </aside>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+  <div class="titulo-seccion">
+    <span class="numero-romano">IV.</span>
+    <h2>Iniciemos una <em>producción</em></h2>
+  </div>
+
+  <form class="formulario" id="formContacto">
+    <div class="campo">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" name="nombre" required>
+    </div>
+    <div class="campo">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+    <div class="campo">
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+    </div>
+    <button type="submit" class="enlace-dorado enlace-dorado--boton">
+      Enviar mensaje <span>→</span>
+    </button>
+    <p class="form-nota" id="formNota" role="status"></p>
+  </form>
+
+  <div class="redes">
+    <a href="#" target="_blank" rel="noopener">Instagram</a>
+    <a href="#" target="_blank" rel="noopener">Vimeo</a>
+    <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <span>© MMXXVI Nombre Apellido</span>
+  <span>Todos los derechos reservados</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
